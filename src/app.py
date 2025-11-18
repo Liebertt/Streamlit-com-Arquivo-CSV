@@ -13,7 +13,7 @@ def salva_dados(caminho_arquivo, dataframe):
 arquivo_csv = "arquivo_dados.csv"
 
 st.markdown("# Gerenciador de Atividades")
-st.markdown("**Atualize**, **adicione**, **remover** ou **desative**suas atividades diárias.")
+st.markdown("**Atualizar**, **adicionar**, **remover** ou **desativar** suas atividades diárias.")
 dados = carrega_dados(arquivo_csv)
 
 with st.container():
